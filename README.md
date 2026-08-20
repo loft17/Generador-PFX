@@ -2,6 +2,8 @@
 
 Aplicación de escritorio con interfaz gráfica (Tkinter + ttkbootstrap) que guía al usuario en la generación de certificados **PFX (PKCS#12)** a partir de un certificado y una clave privada existentes.
 
+Python desktop app (Tkinter + ttkbootstrap) that walks you through generating PFX (PKCS#12) certificates from an existing certificate and private key.
+
 ## Características
 
 - Combina un certificado (`.crt` / `.pem` / `.cer`) y una clave privada (`.key` / `.pem`) en un archivo `.pfx`.
